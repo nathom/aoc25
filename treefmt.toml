@@ -1,0 +1,4 @@
+[formatter.ormolu]
+command = "ormolu"
+options = ["--mode", "inplace", "--ghc-opt", "-XImportQualifiedPost"]
+includes = ["*.hs"]
