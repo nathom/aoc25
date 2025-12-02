@@ -13,3 +13,15 @@ executable day01
         base >=4.7,
         megaparsec,
         text
+
+executable day02
+    main-is:          Day02.hs
+    hs-source-dirs:   .
+    default-language: Haskell2010
+    default-extensions: ImportQualifiedPost
+    other-modules: Common
+    build-depends:
+        base >=4.7,
+        megaparsec,
+        text,
+        containers

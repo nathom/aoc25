@@ -4,7 +4,6 @@ import Common (parseFile)
 import Control.Applicative ((<|>))
 import Data.List (foldl', scanl)
 import Data.Text qualified as T
-import Data.Void (Void)
 import Text.Megaparsec
 import Text.Megaparsec.Char
 import Text.Megaparsec.Char.Lexer qualified as Lex
@@ -15,8 +14,6 @@ data Dir = L | R
 
 data Rot = Rot Dir Int
   deriving (Show, Eq)
-
-type Parser = Parsec Void T.Text
 
 dirSign :: Dir -> Int
 dirSign L = -1
