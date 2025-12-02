@@ -31,7 +31,7 @@ solve1 rots = length $ filter (== 0) $ scanl update 50 rots
     update pos (Rot d x) = (pos + (dirSign d) * x) `mod` 100
 
 solve2 :: [Rot] -> Int
-solve2 rots = snd $ foldl expand (50, 0) rots
+solve2 rots = snd $ foldl' expand (50, 0) rots
   where
     expand (pos, count) (Rot d x) =
       let steps = [pos + dirSign d * n | n <- [1 .. x]]
